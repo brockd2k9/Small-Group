@@ -409,6 +409,26 @@ export async function setWeekDay(weekStart: string, day: Weekday, scheduleId: st
   });
 }
 
+/** Remove a day from a week plan so it falls back to the recurring week (or the schedule's own days). */
+export async function unsetWeekDay(weekStart: string, day: Weekday) {
+  await db.transaction('rw', db.weekPlans, async () => {
+    const plan = await getWeekPlan(weekStart);
+    if (!plan || !(day in plan.days)) return;
+    const days = { ...plan.days };
+    delete days[day];
+    await db.weekPlans.update(plan.id, { days, updatedAt: nowISO() });
+  });
+}
+
+export async function setWeekNotes(weekStart: string, notes: string) {
+  await db.transaction('rw', db.weekPlans, async () => {
+    const now = nowISO();
+    const plan = await getWeekPlan(weekStart);
+    if (plan) await db.weekPlans.update(plan.id, { notes: notes || undefined, updatedAt: now });
+    else if (notes.trim()) await db.weekPlans.add({ id: newId(), weekStart, days: {}, notes, createdAt: now, updatedAt: now });
+  });
+}
+
 /** Copy one week's plan (including the "default" recurring week) to another week. Existing days are replaced. */
 export async function copyWeekPlan(fromWeek: string, toWeek: string) {
   const from = await getWeekPlan(fromWeek);

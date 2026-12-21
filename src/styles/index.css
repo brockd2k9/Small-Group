@@ -1,0 +1,349 @@
+@import 'tailwindcss';
+
+/* ---------- Bundled font (no network) ---------- */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/inter/files/inter-latin-400-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('@fontsource/inter/files/inter-latin-500-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('@fontsource/inter/files/inter-latin-600-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('@fontsource/inter/files/inter-latin-700-normal.woff2') format('woff2');
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------- Design tokens ---------- */
+:root {
+  --c-bg: #f5f6f4;
+  --c-surface: #ffffff;
+  --c-surface-2: #f9faf9;
+  --c-surface-3: #eef1ef;
+  --c-border: #e4e8e5;
+  --c-border-strong: #d3d9d5;
+  --c-text: #263238;
+  --c-muted: #7b858d;
+  --c-soft: #526477;
+  --c-heading: #24364b;
+  --c-primary: #24364b;
+  --c-primary-hover: #1b2a3b;
+  --c-primary-fg: #ffffff;
+  --c-sage: #78947e;
+  --c-sage-soft: #e9efe9;
+  --c-sage-ink: #4f6b55;
+  --c-blue: #6c8fb3;
+  --c-blue-soft: #e8eef5;
+  --c-blue-ink: #3f6386;
+  --c-amber: #d3a65a;
+  --c-amber-soft: #f7f0e2;
+  --c-amber-ink: #7d5a1c;
+  --c-red: #b4534a;
+  --c-red-soft: #f6e9e7;
+  --c-red-ink: #8f3d35;
+  --c-sidebar: #24364b;
+  --c-sidebar-fg: #c9d3dc;
+  --c-sidebar-active: #314861;
+  --c-brand: #d3a65a;
+  --c-focus: #6c8fb3;
+  --c-chart-grid: #e8ece9;
+  color-scheme: light;
+}
+
+.dark {
+  --c-bg: #12181f;
+  --c-surface: #19212a;
+  --c-surface-2: #1d2630;
+  --c-surface-3: #243039;
+  --c-border: #2a3540;
+  --c-border-strong: #364451;
+  --c-text: #dfe5e9;
+  --c-muted: #8f9aa3;
+  --c-soft: #a9b5c0;
+  --c-heading: #eef2f5;
+  --c-primary: #7fa2c6;
+  --c-primary-hover: #94b3d3;
+  --c-primary-fg: #0f1720;
+  --c-sage: #8fae95;
+  --c-sage-soft: #1f2d25;
+  --c-sage-ink: #a9c7ae;
+  --c-blue: #7fa2c6;
+  --c-blue-soft: #1d2a38;
+  --c-blue-ink: #a7c1dc;
+  --c-amber: #c9a15b;
+  --c-amber-soft: #2e2719;
+  --c-amber-ink: #dcbd85;
+  --c-red: #cf766d;
+  --c-red-soft: #33201f;
+  --c-red-ink: #e6a39b;
+  --c-sidebar: #0f141a;
+  --c-sidebar-fg: #a9b5c0;
+  --c-sidebar-active: #1f2a35;
+  --c-brand: #c9a15b;
+  --c-focus: #7fa2c6;
+  --c-chart-grid: #26313b;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-surface-2: var(--c-surface-2);
+  --color-surface-3: var(--c-surface-3);
+  --color-line: var(--c-border);
+  --color-line-strong: var(--c-border-strong);
+  --color-ink: var(--c-text);
+  --color-muted: var(--c-muted);
+  --color-soft: var(--c-soft);
+  --color-heading: var(--c-heading);
+  --color-primary: var(--c-primary);
+  --color-primary-hover: var(--c-primary-hover);
+  --color-primary-fg: var(--c-primary-fg);
+  --color-sage: var(--c-sage);
+  --color-sage-soft: var(--c-sage-soft);
+  --color-sage-ink: var(--c-sage-ink);
+  --color-blue: var(--c-blue);
+  --color-blue-soft: var(--c-blue-soft);
+  --color-blue-ink: var(--c-blue-ink);
+  --color-amber: var(--c-amber);
+  --color-amber-soft: var(--c-amber-soft);
+  --color-amber-ink: var(--c-amber-ink);
+  --color-danger: var(--c-red);
+  --color-danger-soft: var(--c-red-soft);
+  --color-danger-ink: var(--c-red-ink);
+  --color-sidebar: var(--c-sidebar);
+  --color-sidebar-fg: var(--c-sidebar-fg);
+  --color-sidebar-active: var(--c-sidebar-active);
+  --color-focus: var(--c-focus);
+  --color-brand: var(--c-brand);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv11', 'ss01';
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    background: var(--c-bg);
+    color: var(--c-text);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  :focus-visible {
+    outline: 2px solid var(--c-focus);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  select {
+    cursor: pointer;
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--c-blue) 30%, transparent);
+  }
+  input[type='date']::-webkit-calendar-picker-indicator {
+    opacity: 0.55;
+    cursor: pointer;
+  }
+  .dark input[type='date']::-webkit-calendar-picker-indicator,
+  .dark input[type='time']::-webkit-calendar-picker-indicator {
+    filter: invert(0.8);
+  }
+}
+
+@layer components {
+  .input {
+    @apply block w-full rounded-md border border-line-strong bg-surface px-3 py-2 text-sm text-ink placeholder:text-muted/80 transition-colors;
+    @apply focus:border-blue focus:outline-none focus:ring-2 focus:ring-blue/25;
+    @apply disabled:cursor-not-allowed disabled:bg-surface-3 disabled:text-muted;
+  }
+  .input[aria-invalid='true'] {
+    @apply border-danger focus:ring-danger/25;
+  }
+  .label {
+    @apply mb-1.5 block text-[13px] font-medium text-soft;
+  }
+  .card {
+    @apply rounded-lg border border-line bg-surface;
+  }
+  .table-base {
+    @apply w-full border-collapse text-left text-sm;
+  }
+  .table-base th {
+    @apply border-b border-line bg-surface-2 px-4 py-2.5 text-xs font-semibold tracking-wide text-muted uppercase;
+  }
+  .table-base td {
+    @apply border-b border-line px-4 py-3 align-middle;
+  }
+  .table-base tbody tr:last-child td {
+    @apply border-b-0;
+  }
+  .table-base tbody tr.row-link:hover td {
+    @apply bg-surface-2;
+  }
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--c-border-strong) transparent;
+  }
+}
+
+/* Recharts text colors follow the theme */
+.recharts-text,
+.recharts-cartesian-axis-tick-value {
+  fill: var(--c-muted);
+  font-size: 12px;
+}
+.recharts-legend-item-text {
+  color: var(--c-soft) !important;
+  font-size: 12px;
+}
+.recharts-default-tooltip {
+  background: var(--c-surface) !important;
+  border: 1px solid var(--c-border) !important;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+/* ---------- Print ---------- */
+@page {
+  size: letter;
+  margin: 0.6in 0.6in 0.7in 0.6in;
+  @bottom-right {
+    content: 'Page ' counter(page) ' of ' counter(pages);
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 8.5pt;
+    color: #7b858d;
+  }
+}
+
+.print-only {
+  display: none;
+}
+
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #1f2a33 !important;
+    font-size: 10.5pt;
+  }
+  .no-print,
+  .no-print * {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  #root > .app-shell {
+    display: block !important;
+    height: auto !important;
+    overflow: visible !important;
+  }
+  .app-main {
+    overflow: visible !important;
+    height: auto !important;
+    padding: 0 !important;
+  }
+  .report-page {
+    box-shadow: none !important;
+    border: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: auto !important;
+    max-width: none !important;
+  }
+  .avoid-break {
+    break-inside: avoid;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    break-after: avoid;
+    break-inside: avoid;
+  }
+  tr,
+  li {
+    break-inside: avoid;
+  }
+  thead {
+    display: table-header-group;
+  }
+  .break-before {
+    break-before: page;
+  }
+  /* Force light colors in print even in dark theme */
+  .dark {
+    --c-bg: #ffffff;
+    --c-surface: #ffffff;
+    --c-surface-2: #f7f8f7;
+    --c-surface-3: #eef1ef;
+    --c-border: #dfe4e1;
+    --c-border-strong: #cfd6d2;
+    --c-text: #1f2a33;
+    --c-muted: #6b757d;
+    --c-soft: #4a5b6c;
+    --c-heading: #24364b;
+    --c-chart-grid: #e8ece9;
+    color-scheme: light;
+  }
+}
+
+/* ---------- Schedule grid ---------- */
+.grid-cell-error {
+  box-shadow: inset 0 0 0 2px var(--c-red);
+}
+.grid-cell-warning {
+  box-shadow: inset 0 0 0 2px var(--c-amber);
+}
+.drop-target {
+  box-shadow: inset 0 0 0 2px var(--c-blue);
+  background: var(--c-blue-soft) !important;
+}
+
+/* ---------- Classroom display ---------- */
+.classroom-display {
+  background: #1b2836;
+  color: #f2f5f7;
+}
+.classroom-display .cd-muted {
+  color: #a9b8c6;
+}
+
+@media print {
+  .print-landscape-hint {
+    display: none;
+  }
+  .schedule-print-table {
+    font-size: 9pt;
+  }
+  .schedule-print-table td,
+  .schedule-print-table th {
+    padding: 4pt 5pt !important;
+  }
+}

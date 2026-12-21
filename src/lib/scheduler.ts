@@ -937,6 +937,30 @@ function precheck(ctx: Ctx, schedule: Schedule, mode: 'all' | 'fill'): Conflict[
         blockIds: [],
       });
     } else {
+      // A group that must get teacher-led time but cannot use any teacher-led station
+      for (const gi of needTL) {
+        const g = groups[gi];
+        const options = tlStations.filter((t) => ctx.avail[t].some(Boolean));
+        const allowed = options.filter((t) => !ctx.reqAvoid[gi].has(t));
+        const fits = allowed.filter((t) => sizes[gi] <= stations[t].capacity);
+        if (fits.length) continue;
+        const avoided = options.filter((t) => ctx.reqAvoid[gi].has(t)).map((t) => stations[t].name);
+        const small = allowed.map((t) => stations[t]);
+        add({
+          key: `tl-impossible-${g.id}`,
+          code: 'require-teacher-led',
+          title: `${g.name} cannot get a teacher-led session`,
+          message: avoided.length && !small.length
+            ? `${g.name} must receive a teacher-led session, but a required rule keeps it away from ${avoided.join(' and ')}, the only teacher-led station${avoided.length === 1 ? '' : 's'} available.`
+            : small.length
+              ? `${g.name} must receive a teacher-led session, but has ${plural(sizes[gi], 'student')} and ${small.map((x) => `${x.name} holds ${x.capacity}`).join(', ')}.`
+              : `${g.name} must receive a teacher-led session, but no teacher-led station is available during this schedule's rotations.`,
+          suggestion: avoided.length && !small.length ? `Remove or make preferred the rule that keeps ${g.name} away from ${avoided[0]}, or add another teacher-led station.` : 'Raise the teacher-led station\'s capacity, change its available times, or make the teacher-led rule preferred for this group.',
+          groupIds: [g.id],
+          stationIds: options.map((t) => stations[t].id),
+          blockIds: [],
+        });
+      }
       let opportunities = 0;
       slots.forEach((_, s) => {
         const adults = ctx.staff.filter((p) => p.avail[s]).length;

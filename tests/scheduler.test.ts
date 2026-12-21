@@ -344,6 +344,22 @@ describe('generation: impossible schedules are explained, never silently invalid
     expect(a.conflicts.some((c) => c.code === 'unassigned')).toBe(true);
   });
 
+  it('a group required to get teacher-led time but kept away from the only teacher-led station is named', () => {
+    const input = make({
+      groups: [{ name: 'A', size: 4 }, { name: 'B', size: 4 }],
+      stations: four(),
+      rules: [
+        { type: 'require-teacher-led', strength: 'required', groupId: 'all' },
+        { type: 'avoid-station', strength: 'required', groupId: 'g-A', stationId: 'st-Teacher' },
+      ],
+    });
+    const res = generateSchedule(input);
+    expect(res.status).toBe('infeasible');
+    const f = res.findings.find((x) => x.key === 'tl-impossible-g-A');
+    expect(f?.message).toBe('A must receive a teacher-led session, but a required rule keeps it away from Teacher, the only teacher-led station available.');
+    expect(f?.groupIds).toEqual(['g-A']);
+  });
+
   it('teacher unavailable for part of the schedule leaves too little teacher-led time', () => {
     const input = make({
       groups: [{ name: 'A', size: 4 }, { name: 'B', size: 4 }, { name: 'C', size: 4 }, { name: 'D', size: 4 }],
@@ -487,5 +503,54 @@ describe('preferences', () => {
     const input = make({ groups: [{ name: 'A', size: 4 }, { name: 'B', size: 4 }], stations: four(), rotations: 4 });
     const res = generateSchedule(input);
     for (const row of grid(input, res.assignments)) expect(new Set(row).size).toBe(4);
+  });
+});
+
+import { BUILT_IN_TEMPLATES } from '../src/lib/defaults';
+import { rebuildTimeline, scheduleFromTemplate, templateFromSchedule } from '../src/lib/templates';
+
+describe('templates', () => {
+  it('every built-in template generates a valid schedule with matching groups and stations', () => {
+    for (const t of BUILT_IN_TEMPLATES) {
+      let k = 0;
+      const groups = Array.from({ length: t.config.groupCount }, (_, i) => group(`T${i}`, 5).group);
+      const studs = groups.flatMap((g) => g.studentIds.map((sid) => ({ id: sid, firstName: sid, lastName: '', grade: '2', status: 'active' as const, createdAt: T0, updatedAt: T0 })));
+      const twoAdults = /two adults/.test(t.name);
+      const staffIds = twoAdults ? ['staff-0', 'staff-1'] : ['staff-0'];
+      const { schedule, missingStations } = scheduleFromTemplate(t, { name: t.name, days: ['mon'], groupIds: groups.map((g) => g.id), stations: [], staffIds, makeId: () => `id${++k}`, now: T0 });
+      const stations = missingStations.map((m) => station(m.name, { id: m.id, capacity: m.capacity, teacherLed: m.teacherLed, allowSharing: m.allowSharing, type: m.type }));
+      const staff = staffIds.map((id) => ({ id, name: id, createdAt: T0, updatedAt: T0 }));
+      const res = generateSchedule({ schedule, groups, stations, staff, students: studs });
+      if (twoAdults) {
+        // With one adult the template is honestly reported as infeasible, with a reason.
+        const one = generateSchedule({ schedule: { ...schedule, staff: [schedule.staff[0]] }, groups, stations, staff, students: studs });
+        expect(one.status).toBe('infeasible');
+        expect(one.findings.some((f) => /cannot be used because not enough adults are free/.test(f.message))).toBe(true);
+      }
+      expect(res.status, t.name).toBe('valid');
+      expect(analyzeSchedule({ schedule: { ...schedule, assignments: res.assignments }, groups, stations, staff, students: studs }).valid, t.name).toBe(true);
+    }
+  });
+
+  it('matches existing stations by name and round-trips through a saved template', () => {
+    const t = BUILT_IN_TEMPLATES[0];
+    let k = 0;
+    const existing = station('teacher table', { teacherLed: true });
+    const { schedule, missingStations } = scheduleFromTemplate(t, { name: 'X', days: ['mon'], groupIds: [], stations: [existing], staffIds: [], makeId: () => `n${++k}`, now: T0 });
+    expect(schedule.stationIds[0]).toBe(existing.id);
+    expect(missingStations.length).toBe(3);
+    const cfg = templateFromSchedule(schedule, [existing]);
+    expect(cfg.blocks.length).toBe(t.config.blocks.length);
+    expect(cfg.rules).toEqual([{ type: 'require-teacher-led', strength: 'required', stationKey: undefined }]);
+  });
+
+  it('rebuilding the timeline keeps rotation ids so assignments survive', () => {
+    const input = make({ groups: [{ name: 'A', size: 3 }], stations: four(), rotations: 3 });
+    const oldIds = rotationSlots(input.schedule.blocks).map((s) => s.id);
+    let k = 0;
+    const r = rebuildTimeline(input.schedule, { startTime: '10:00', rotationCount: 2, rotationMinutes: 30, transitionMinutes: 0 }, () => `x${++k}`);
+    expect(rotationSlots(r.blocks).map((s) => s.id)).toEqual(oldIds.slice(0, 2));
+    expect(r.dropped).toBe(1);
+    expect(r.endTime).toBe('11:00');
   });
 });

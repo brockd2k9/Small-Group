@@ -156,7 +156,7 @@ export const BUILT_IN_TEMPLATES: ScheduleTemplate[] = [
   {
     id: 'tpl-teacher-led',
     name: 'Teacher-led rotation (two adults)',
-    description: 'Two teacher-led tables (for example a teacher and an assistant) plus two independent stations. With only one adult available, groups take turns at the teacher-led tables.',
+    description: 'Two teacher-led tables plus two independent stations. Needs two adults (for example a teacher and an assistant); add the second adult on the Teachers step. With one adult, the scheduler explains that there are not enough stations.',
     builtIn: true,
     createdAt: T,
     updatedAt: T,

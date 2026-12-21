@@ -197,3 +197,18 @@ describe('participation insights', () => {
     expect(unassignedStudents([st('a'), st('b'), st('c', 'archived')], groups).map((s) => s.id)).toEqual(['b']);
   });
 });
+
+import { scheduleForDate } from '../src/lib/plan';
+describe('schedule for a date', () => {
+  const mk = (id: string, days: Schedule['days']) => ({ ...schedule, id, name: id, days });
+  const schedules = [mk('A', ['mon']), mk('B', ['tue']), mk('C', [])];
+  const plan = (weekStart: string, days: Record<string, string | null>) => ({ id: weekStart, weekStart, days, createdAt: '', updatedAt: '' });
+  it('prefers the specific week, then the recurring week, then schedule days', () => {
+    const plans = [plan('default', { mon: 'C' }), plan('2026-03-02', { tue: 'C', wed: null })];
+    expect(scheduleForDate(plans, schedules, '2026-03-02').schedule?.id).toBe('C'); // default week Monday
+    expect(scheduleForDate(plans, schedules, '2026-03-03')).toMatchObject({ source: 'week' });
+    expect(scheduleForDate(plans, schedules, '2026-03-04').schedule).toBeNull(); // explicitly none
+    expect(scheduleForDate([], schedules, '2026-03-10')).toMatchObject({ source: 'schedule-days' });
+    expect(scheduleForDate([], schedules, '2026-03-12')).toMatchObject({ schedule: null, source: 'none' });
+  });
+});
