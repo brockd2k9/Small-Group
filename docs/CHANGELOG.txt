@@ -1,0 +1,39 @@
+SMALL GROUP ROTATION MANAGER - CHANGELOG
+======================================================================
+
+Version 1.0.0 ({{DATE}})
+----------------------------------------------------------------------
+First release.
+
+  - Students: add, edit, archive, restore and permanently delete (with
+    confirmation); search, grade filter, alphabetical sorting; CSV
+    import with validation and CSV export; membership in several groups.
+  - Groups: color, subject, target skill, notes, preferred station and
+    duration; add and remove students; duplicate; printable roster.
+  - Stations: capacity, location, type, materials, available days and
+    times, teacher-led stations, optional fixed adult, sharing, active
+    or inactive.
+  - Schedule builder in six steps with a visual timeline: rotations,
+    transitions, breaks, lunch and unavailable blocks; groups and
+    stations; adults and their unavailable times; required and
+    preferred rules; repeat policy.
+  - Deterministic constraint-aware scheduler: enforces capacity,
+    availability, sharing, one adult per teacher-led station, locks and
+    required rules; explains impossible setups in plain language and
+    lists tested fixes; never labels a schedule with conflicts as valid.
+  - Grid editor: drag to swap, click to edit, keyboard swap, lock,
+    undo and redo, reset to generated, fill empty cells, conflict list
+    with highlighted cells, group and station views, CSV export, print.
+  - Seven sample configurations and user-saved templates.
+  - Weekly planner: recurring week and per-week changes, copy a day,
+    edit a single day, duplicate previous week, copy to next week, notes.
+  - Live rotations with a clock-based timer (survives tab changes and
+    restarts), pause, resume, next, previous, restart, end, optional
+    sound and automatic advance; full-screen classroom display.
+  - Participation recording (completed, absent, missed, rescheduled),
+    saved only on teacher confirmation; missed-rotation review.
+  - Session history with search, filters, editing and CSV export.
+  - Seven printable US Letter reports with page numbers.
+  - Automatic saving, recovery copy, JSON backup and validated restore
+    (merge or replace, with undo), clear all data, removable sample data.
+  - Light and dark themes, welcome tour, searchable built-in help.

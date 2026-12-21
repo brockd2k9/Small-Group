@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>User Guide - Small Group Rotation Manager</title>
+    <style>
+      /*FONTS*/
+      /*GUIDE_CSS*/
+    </style>
+  </head>
+  <body>
+    <p class="eyebrow">Version {{VERSION}}</p>
+    <h1>Small Group Rotation Manager<br />User Guide</h1>
+    <p class="lede">An offline application for planning and running small-group rotations: students, groups, stations, automatic scheduling, a weekly planner, a live classroom timer and display, participation records and printable reports.</p>
+    <hr class="rule" />
+
+    <h3>Contents</h3>
+    <ol class="toc">
+      <li>About this application</li>
+      <li>Installing and opening</li>
+      <li>How your records are stored</li>
+      <li>First run and sample data</li>
+      <li>Finding your way around</li>
+      <li>Dashboard</li>
+      <li>Students</li>
+      <li>Groups</li>
+      <li>Stations</li>
+      <li>Creating a schedule</li>
+      <li>Rules and how the scheduler works</li>
+      <li>When no schedule is possible</li>
+      <li>Editing the schedule grid</li>
+      <li>Templates</li>
+      <li>Weekly Planner</li>
+      <li>Live rotations and the classroom display</li>
+      <li>Recording participation</li>
+      <li>Session history and missed rotations</li>
+      <li>Reports and printing</li>
+      <li>Settings</li>
+      <li>Backups, restoring and exports</li>
+      <li>Moving to a new computer</li>
+      <li>Troubleshooting</li>
+      <li>Privacy</li>
+      <li>Keyboard use and accessibility</li>
+    </ol>
+
+    <h2>1. About this application</h2>
+    <p>Small Group Rotation Manager helps elementary teachers, interventionists, special educators, homeschool families and tutors plan which group goes to which station and when, run those rotations with a classroom timer, and keep a record of who took part. It works entirely offline in Google Chrome or Microsoft Edge. There is no account, subscription or installation.</p>
+    <div class="box">
+      <p><strong>What it is and is not.</strong> This is a planning and record-keeping tool. The sample configurations are examples, not recommended or required instructional models. The scheduler arranges groups according to the rules you set; it does not decide what instruction students need.</p>
+    </div>
+
+    <h2>2. Installing and opening</h2>
+    <ol class="steps">
+      <li><strong>Unzip the download.</strong> On Windows, right-click the ZIP file and choose <em>Extract All</em>. On a Mac, double-click it.</li>
+      <li><strong>Keep the folder in a permanent place</strong>, such as Documents.</li>
+      <li><strong>Open SmallGroupRotationManager.html in Chrome or Edge.</strong> Right-click the file and choose <em>Open with</em>. If Chrome or Edge is your default browser, double-click the file.</li>
+      <li><strong>Bookmark it</strong> with <span class="key">Ctrl</span> + <span class="key">D</span> (<span class="key">Cmd</span> + <span class="key">D</span> on a Mac).</li>
+    </ol>
+    <p><strong>Supported browsers:</strong> current versions of Google Chrome and Microsoft Edge on Windows and macOS. Firefox and Safari are not supported. Chromebooks, tablets and phones have not been tested.</p>
+    <p>The application is a single file. It loads no fonts, scripts or images from the internet and works with no connection at all.</p>
+
+    <h2>3. How your records are stored</h2>
+    <p>Each change is saved automatically as soon as you make it, using the browser's built-in database (IndexedDB) on your computer. The top bar shows when your records were last saved. There is no Save button to remember.</p>
+    <ul>
+      <li><strong>Records belong to the browser, not the file.</strong> If you open the application in Chrome, your records are kept in Chrome on this computer. Edge, a different Chrome profile, or another computer will show an empty workspace.</li>
+      <li><strong>Moving or renaming the application file is safe.</strong> Chrome and Edge keep the records for local files together, so the same records appear after you move or rename the file.</li>
+      <li><strong>Clearing browsing data erases records.</strong> Clearing "cookies and other site data" removes them. Private, incognito and guest windows also discard records when closed.</li>
+      <li><strong>A recovery copy.</strong> A few seconds after changes, the application keeps an extra recovery copy in a second browser storage area. If the main database is ever found empty while a recovery copy exists, the application offers to restore it when it opens. The recovery copy is skipped when records grow beyond about 4 MB, so it does not replace backup files.</li>
+      <li><strong>Storage problems are never silent.</strong> If the browser refuses to store records (for example, because site data is blocked), the application shows a clear message instead of continuing without saving.</li>
+    </ul>
+    <div class="box warn">
+      <p><strong>Your backups are your safety net.</strong> Download a backup file regularly (Settings &gt; Data &amp; backups). The top bar shows when a backup is due; change the reminder interval in Settings &gt; Display &amp; print.</p>
+    </div>
+
+    <h2>4. First run and sample data</h2>
+    <p>The first time you open the application, a short welcome tour asks for your name, school and school year (all optional), explains how records are stored, and lets you choose <strong>Start with my own class</strong> (an empty workspace) or <strong>Explore with sample data</strong>. Your name is added as the first adult who can lead teacher-led stations. You can skip the tour and view it again from Settings &gt; General.</p>
+    <p>Sample data adds 20 fictional students in four groups, five stations, one sample teacher, two schedules (Literacy Rotations on Monday, Wednesday and Friday; Math Rotations on Tuesday and Thursday), a recurring week and six school days of past sessions, including absent, missed and rescheduled examples. Sample records carry an amber <strong>Sample</strong> label and a banner appears at the top of the screen while they are loaded. Remove them at any time in Settings &gt; Data &amp; backups; removing sample data never affects your own records.</p>
+    <figure>{{SHOT:dashboard}}<figcaption>The dashboard with sample data loaded.</figcaption></figure>
+
+    <h2>5. Finding your way around</h2>
+    <p>The sidebar lists every area: Dashboard, Students, Groups, Stations, Schedule Builder, Weekly Planner, Live Rotations, Session History, Reports and Settings. The amber <strong>New schedule</strong> button at the top of the sidebar starts a schedule from anywhere. Collapse the sidebar with <strong>Collapse sidebar</strong> to gain space. Below it are <strong>Help &amp; guide</strong> (searchable) and <strong>Privacy &amp; data</strong>.</p>
+    <p>The top bar shows the last-saved time, backup reminders, a notice while live rotations are running, and a <strong>New</strong> menu: new schedule, add student, create group, create station, start live rotations and record participation.</p>
+
+    <h2>6. Dashboard</h2>
+    <p>The dashboard shows only figures calculated from your records: total active students, groups with students, available stations, group rotations planned this week, rotations still to come this week, completed sessions, scheduling conflicts across all schedules, and students without a group. Below are today's schedule, upcoming rotations, a group overview, today's station availability, schedules with conflicts and recent activity. A new workspace shows a <strong>Getting started</strong> checklist instead of empty numbers.</p>
+
+    <h2>7. Students</h2>
+    <ul>
+      <li><strong>Add student:</strong> first name and grade are required; last name, student ID and notes are optional. Choose groups while adding.</li>
+      <li><strong>Search, filter and sort:</strong> search by name or ID, filter by grade or by Active, Without a group, Archived or All, and sort alphabetically.</li>
+      <li><strong>Import CSV:</strong> columns First Name, Last Name, Grade, Student ID, Group and Notes. Download the template from the import dialog. Each row is checked before import and problems are listed by row. Students already present (same student ID, or same name and grade) are skipped. Group names that do not exist yet are created.</li>
+      <li><strong>Export CSV</strong> of the student list.</li>
+      <li><strong>Archive</strong> a student who leaves: they stay in history and reports but are left out of schedules and capacity counts. <strong>Restore</strong> brings them back. Only archived students can be deleted permanently, after confirmation.</li>
+    </ul>
+
+    <h2>8. Groups</h2>
+    <p>A group has a name, color, students, and optional subject, target skill, notes, preferred station and preferred duration. Students can belong to several groups; a student is never added to the same group twice. Duplicate a group to copy its settings and students, print a roster from the group's page, or delete it (schedules that used it are tidied automatically).</p>
+    <figure>{{SHOT:groups}}<figcaption>Groups with their students and focus.</figcaption></figure>
+
+    <h2>9. Stations</h2>
+    <p>For each station set a name, description, subject, capacity, location, type, materials, available days, available time windows and whether it is active.</p>
+    <ul>
+      <li><strong>Capacity</strong> is the most students who can be there at once. The scheduler never exceeds it, and a hand edit that does is flagged.</li>
+      <li><strong>Teacher-led</strong> stations need an adult for the whole rotation, and one adult cannot lead two stations at once. You can tie a station to one specific adult.</li>
+      <li><strong>Groups may share</strong> lets several groups use the station in the same rotation while capacity allows. Without it, a station hosts one group at a time.</li>
+    </ul>
+    <figure>{{SHOT:stations}}<figcaption>Stations with capacity, type and availability.</figcaption></figure>
+
+    <h2>10. Creating a schedule</h2>
+    <p>Select <strong>New schedule</strong>. Start blank, from one of your templates, or from a sample configuration. Then work through six steps; every change saves automatically.</p>
+    <figure>{{SHOT:newschedule}}<figcaption>Starting a schedule from a sample configuration.</figcaption></figure>
+    <ol class="steps">
+      <li><strong>Setup:</strong> name, description, the days the schedule normally runs, and its start and end time.</li>
+      <li><strong>Timeline:</strong> choose the first start time, number of rotations, minutes per rotation and transition minutes, add breaks, lunch or unavailable times after any rotation, and select <em>Apply timeline</em>. The app shows how many minutes the timeline needs and warns if it runs past the end time. Edit individual blocks for uneven lengths. Existing assignments are kept for rotations that still exist.</li>
+      <li><strong>Groups &amp; stations:</strong> choose which groups rotate and which stations they can use. A summary warns when there are more groups than stations or more students than seats.</li>
+      <li><strong>Teachers:</strong> choose which adults are available, add times each one is not available, or add an adult.</li>
+      <li><strong>Rules &amp; priorities:</strong> see section 11.</li>
+      <li><strong>Schedule:</strong> generate and adjust the grid (sections 11 to 13).</li>
+    </ol>
+    <figure>{{SHOT:timeline}}<figcaption>The visual timeline and timeline builder.</figcaption></figure>
+
+    <h2>11. Rules and how the scheduler works</h2>
+    <p>Rules you can add, each for one group or every group:</p>
+    <ul>
+      <li>must receive a teacher-led session;</li>
+      <li>must visit a station;</li>
+      <li>must not use a station;</li>
+      <li>two groups never share a station;</li>
+      <li>a station is used only on certain days.</li>
+    </ul>
+    <p>Each rule is <strong>Required</strong> (never broken) or <strong>Preferred</strong> (met when possible). The <strong>repeat policy</strong> says whether a group may visit the same station twice in one day: Never repeat, Avoid when possible, or Allow. You can also ask the scheduler to use each group's preferred station when possible.</p>
+    <figure>{{SHOT:rules}}<figcaption>Priorities and rules.</figcaption></figure>
+    <p>When you select <strong>Generate schedule</strong>, the scheduler searches for an arrangement in which every group has a station in every rotation and nothing breaks a hard limit: station availability, capacity, sharing, an adult for every teacher-led station in use, locked cells, required rules and the repeat policy. It then improves the result for preferred rules, fewer repeats, preferred stations and less sharing. The scheduler is deterministic: the same setup always produces the same schedule. <strong>Fill empty cells</strong> keeps what is already placed and fills only the gaps.</p>
+    <figure>{{SHOT:grid}}<figcaption>A generated, valid schedule. Teacher-led cells show which adult leads them.</figcaption></figure>
+
+    <h2>12. When no schedule is possible</h2>
+    <p>The scheduler never presents a schedule with conflicts as valid. If your required rules cannot all be met, it explains why in plain language, naming the groups, stations and times involved, for example:</p>
+    <ul>
+      <li>more groups than usable stations in a rotation, or more students than seats;</li>
+      <li>a group larger than any station it may use;</li>
+      <li>more teacher-led sessions required than adults and teacher-led stations allow;</li>
+      <li>a group that must get teacher-led time but is kept away from the only teacher-led station;</li>
+      <li>a timeline that runs past the schedule's end time;</li>
+      <li>a locked cell that breaks a rule on its own.</li>
+    </ul>
+    <p>Under the explanation is a list of single changes the scheduler actually tested and confirmed would allow a valid schedule, such as changing a particular rule to preferred, allowing repeats, letting groups share, or unlocking a specific cell. The grid shows the closest arrangement found, with locked cells kept and cells left empty rather than breaking a rule.</p>
+    <figure>{{SHOT:infeasible}}<figcaption>An impossible combination of rules, explained, with a tested fix.</figcaption></figure>
+
+    <h2>13. Editing the schedule grid</h2>
+    <p>Rows are groups and columns are rotations. Switch to <strong>By station</strong> to see which groups are at each station.</p>
+    <ul>
+      <li><strong>Drag</strong> a cell onto another to swap them.</li>
+      <li><strong>Select a cell</strong> to choose its station (each option shows seats used and whether it is shared or in use), add an activity, lock it, clear it, or swap it with another group in the same rotation using the keyboard.</li>
+      <li><strong>Lock</strong> a cell to keep it exactly when you regenerate.</li>
+      <li><strong>Undo</strong> and <strong>Redo</strong> (<span class="key">Ctrl</span> + <span class="key">Z</span>, <span class="key">Ctrl</span> + <span class="key">Y</span>) cover grid changes made during this visit to the page. <strong>Reset to generated</strong> returns to the last automatic result. <strong>Clear unlocked</strong> empties every unlocked cell.</li>
+      <li>Every change is checked against all rules immediately. Cells with a conflict have a red outline and a warning icon; warnings are amber. A legend explains the markers, and selecting an item in <strong>Conflicts and warnings</strong> highlights the cells it affects.</li>
+      <li><strong>Print</strong>, export <strong>CSV</strong>, <strong>Save as template</strong> or <strong>Run live</strong> from the toolbar.</li>
+    </ul>
+
+    <h2>14. Templates</h2>
+    <p>New schedule offers seven sample configurations: four-group, five-group and six-group rotations, a reading intervention block, a math intervention block, an independent-work rotation, and a two-adult teacher-led rotation. Each is labeled <em>Sample configuration</em> and is only a starting point. A template stores the timeline, stations and whole-class rules. Its stations are matched to yours by name; any that are missing can be created for you. Save any schedule as your own template from its Schedule step, and rename or delete your templates in Settings &gt; Templates.</p>
+
+    <h2>15. Weekly Planner</h2>
+    <p>Choose which schedule runs on each day.</p>
+    <ul>
+      <li>The <strong>Recurring week</strong> applies to every week. A <strong>Specific week</strong> can change any day; days you do not change follow the recurring week. If neither sets a day, the schedule whose own days include that weekday is used. Each day shows where its schedule comes from.</li>
+      <li>Each day can be set to a schedule, to <em>No rotations</em>, or back to following the recurring week.</li>
+      <li><strong>Copy to…</strong> copies one day's schedule to another day (for example Monday to Tuesday).</li>
+      <li><strong>Edit day</strong> makes an independent copy of that day's schedule and opens it, so changes affect that day only.</li>
+      <li><strong>Duplicate previous week</strong>, <strong>Copy to next week</strong> and <strong>Save as recurring week</strong> work on whole weeks. Add notes for any week.</li>
+    </ul>
+    <figure>{{SHOT:planner}}<figcaption>The recurring week in the Weekly Planner.</figcaption></figure>
+
+    <h2>16. Live rotations and the classroom display</h2>
+    <p>Open <strong>Live Rotations</strong>, check the date and schedule (the one planned for the date is chosen for you), select <strong>Set up session</strong>, then <strong>Start</strong> when the class begins. The page shows the current rotation or transition, a countdown, where every group is now and where they go next, and the full sequence of the day.</p>
+    <ul>
+      <li><strong>Pause</strong>, <strong>Resume</strong>, <strong>Next</strong>, <strong>Previous</strong>, <strong>Restart</strong> the current part, or <strong>End session</strong>. Select any part of the sequence to jump to it.</li>
+      <li>The timer is calculated from the clock, not from a running counter, so it stays correct if you switch tabs, sleep the computer or close and reopen the application.</li>
+      <li><strong>Advance automatically</strong> moves on when time runs out. <strong>Sound</strong> plays a short tone at the warning time and when a part ends. Set defaults in Settings &gt; Scheduling defaults.</li>
+    </ul>
+    <figure>{{SHOT:live}}<figcaption>Live Rotations during a session.</figcaption></figure>
+    <p><strong>Classroom display</strong> shows the countdown, the time, each group's station and what comes next, in large type for a projector or second screen. Select <strong>Full screen</strong>. Keyboard: <span class="key">Space</span> starts or pauses, the arrow keys move between parts, and <span class="key">Esc</span> returns to the controls.</p>
+    <figure>{{SHOT:display}}<figcaption>The classroom display.</figcaption></figure>
+
+    <h2>17. Recording participation</h2>
+    <p>Nothing is recorded automatically when the timer ends. When you end a session, the application opens <strong>Record participation</strong> for that date and schedule (you can also open it from Session History or the New menu). For each rotation and group, choose a status for each student: <strong>Completed</strong>, <strong>Absent</strong>, <strong>Missed</strong> or <strong>Rescheduled</strong>. Add notes if you wish. <strong>All completed</strong> fills one group; <strong>Mark everyone not yet set as completed</strong> fills the rest after you confirm. Select <strong>Save</strong>. Only rotations you marked are saved. Rotations already recorded for that date are shown read-only so they are never recorded twice.</p>
+    <figure>{{SHOT:record}}<figcaption>Recording participation after a session.</figcaption></figure>
+
+    <h2>18. Session history and missed rotations</h2>
+    <p><strong>Session History</strong> lists every recorded rotation. Search by group, station, student, schedule or notes, and filter by date range, group, station, status and student. Edit a record (date, station name, each student's status and note, session notes) or delete it after confirmation. <strong>Export CSV</strong> exports the filtered records, one row per student.</p>
+    <p>The <strong>Missed rotations</strong> tab lists every absent or missed student with date, rotation, group and station, plus the students who missed most. Select <strong>Mark rescheduled</strong> once a student makes the rotation up.</p>
+    <figure>{{SHOT:history}}<figcaption>Reviewing missed rotations.</figcaption></figure>
+
+    <h2>19. Reports and printing</h2>
+    <p>Seven reports, each shown as a US Letter print preview:</p>
+    <table>
+      <tr><td style="width: 34%"><strong>Daily rotation schedule</strong></td><td>The grid for one date, with adults for teacher-led stations and optionally students' first names.</td></tr>
+      <tr><td><strong>Weekly rotation schedule</strong></td><td>A week (or the recurring week) at a glance, then each day's grid.</td></tr>
+      <tr><td><strong>Group roster</strong></td><td>One group or every group with focus and students.</td></tr>
+      <tr><td><strong>Student participation</strong></td><td>Per student: rotations, completed, absent, missed, rescheduled, not recorded, completion rate and minutes.</td></tr>
+      <tr><td><strong>Station usage</strong></td><td>Recorded use per station, and planned group visits per week from saved schedules.</td></tr>
+      <tr><td><strong>Missed rotations</strong></td><td>Absent and missed students with a check box column for follow-up.</td></tr>
+      <tr><td><strong>Session history</strong></td><td>Every recorded rotation in a period with status counts.</td></tr>
+    </table>
+    <p>Choose the date, week, group or date range, and whether to include student names, notes, your name and school. Select <strong>Print or save as PDF</strong>; choose <em>Save as PDF</em> in the print dialog to create a PDF. Page numbers are added at the bottom of each printed page. For the cleanest result, turn off the browser's own "Headers and footers" and turn on "Background graphics". The completion rate is completed ÷ (completed + absent + missed); rescheduled and unrecorded rotations are not counted in it.</p>
+    <figure>{{SHOT:reports}}<figcaption>The daily schedule report.</figcaption></figure>
+
+    <h2>20. Settings</h2>
+    <ul>
+      <li><strong>General:</strong> teacher name, school, school year; show the welcome guide again.</li>
+      <li><strong>Scheduling defaults:</strong> rotation and transition length, default station capacity, group colors, and timer sound, automatic advance and warning time.</li>
+      <li><strong>Teachers &amp; staff:</strong> add, rename and delete adults.</li>
+      <li><strong>Templates:</strong> use, rename or delete your templates; browse the sample configurations.</li>
+      <li><strong>Display &amp; print:</strong> light, dark or matching theme; 12- or 24-hour time; date format; week start; print defaults; backup reminder interval.</li>
+      <li><strong>Data &amp; backups</strong> and <strong>Privacy</strong>: see sections 21 and 24.</li>
+    </ul>
+
+    <h2>21. Backups, restoring and exports</h2>
+    <p><strong>Download backup file</strong> (Settings &gt; Data &amp; backups) saves every student, group, station, adult, schedule, week plan, session record, template and your settings to one .json file named like <code>SGRM-Backup-2026-09-15-1530.json</code>. You can leave sample data out of the backup.</p>
+    <p><strong>Choose backup file</strong> checks the file before anything changes and shows what it contains. Choose how to restore:</p>
+    <ul>
+      <li><strong>Add missing records</strong> adds records that are not already stored and never changes existing ones.</li>
+      <li><strong>Replace all records</strong> replaces everything after you type REPLACE. Your previous records are kept so you can select <strong>Undo last restore</strong> once.</li>
+    </ul>
+    <p>A restore either completes fully or changes nothing. CSV exports (students, schedules, session history) open in Excel, Google Sheets or Numbers. <strong>Clear all data</strong> deletes every record after you type DELETE ALL; your settings are kept. The page also shows storage status, the last save, the last backup and the recovery copy.</p>
+    <figure>{{SHOT:backup}}<figcaption>Data &amp; backups.</figcaption></figure>
+
+    <h2>22. Moving to a new computer</h2>
+    <ol class="steps">
+      <li>Download a backup on the old computer.</li>
+      <li>Copy the application folder and the backup file to the new computer.</li>
+      <li>Open SmallGroupRotationManager.html in Chrome or Edge, skip or complete the welcome tour, then restore the backup in Settings &gt; Data &amp; backups.</li>
+    </ol>
+
+    <h2>23. Troubleshooting</h2>
+    <table>
+      <tr><td style="width: 34%"><strong>My records are missing</strong></td><td>Use the same browser and profile as before, not a private window. If browser data was cleared, accept the recovery copy if offered, or restore your latest backup.</td></tr>
+      <tr><td><strong>"Local storage is not available"</strong></td><td>The browser is blocking storage. Use a normal Chrome or Edge window and allow site data.</td></tr>
+      <tr><td><strong>No schedule can be generated</strong></td><td>Read the explanation and the tested suggestions (section 12). Making one rule preferred or allowing repeats is often enough.</td></tr>
+      <tr><td><strong>The timer makes no sound</strong></td><td>Turn Sound on and check the volume. Browsers play sound only after you click on the page.</td></tr>
+      <tr><td><strong>Printouts look wrong</strong></td><td>In the print dialog: Paper size Letter, Headers and footers off, Background graphics on.</td></tr>
+      <tr><td><strong>A blank page appears</strong></td><td>Extract the ZIP first, then open the file in Chrome or Edge.</td></tr>
+      <tr><td><strong>Records vanish after signing out</strong></td><td>Some school computers clear browser data on sign-out. Keep backups current and restore at the start of each session, or ask your IT team.</td></tr>
+    </table>
+
+    <h2>24. Privacy</h2>
+    <p>The application has no accounts, no cloud storage, no analytics, tracking or advertising, and makes no network connections. Everything stays in your browser on your computer. Backup files, CSV exports and PDFs are saved only where you choose. Follow your school or district's policies for student information and enter only what you need: a first name and grade are enough. The application makes no claims of compliance with any privacy law or regulation, including FERPA. See PRIVACY-AND-LICENSE.txt and Settings &gt; Privacy.</p>
+
+    <h2>25. Keyboard use and accessibility</h2>
+    <ul>
+      <li>Every control can be reached with <span class="key">Tab</span> and used with <span class="key">Enter</span> or <span class="key">Space</span>; focus is clearly outlined.</li>
+      <li>Dialogs keep focus inside them and close with <span class="key">Esc</span>.</li>
+      <li>Schedule cells can be changed, locked and swapped from the cell dialog without dragging. Conflicts are shown with an icon and outline, and named in each cell's label, not by color alone.</li>
+      <li>Undo and redo in the grid: <span class="key">Ctrl</span> + <span class="key">Z</span> and <span class="key">Ctrl</span> + <span class="key">Y</span>.</li>
+      <li>On the classroom display: <span class="key">Space</span>, arrow keys and <span class="key">Esc</span>.</li>
+    </ul>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+SMALL GROUP ROTATION MANAGER
+Version {{VERSION}}
+Privacy information and license terms
+======================================================================
+
+
+PRIVACY
+----------------------------------------------------------------------
+
+Where information is stored
+  Everything you enter is stored only on your computer, inside the web
+  browser you use to open the application (Google Chrome or Microsoft
+  Edge). Records are saved in the browser's built-in database
+  (IndexedDB), with a recovery copy in the browser's local storage.
+
+What the application does not do
+  - It has no accounts, no sign-in and no cloud storage.
+  - It makes no network connections. Its content security policy blocks
+    connections to servers.
+  - It contains no analytics, tracking, advertising or third-party
+    services.
+  - It does not send information to the seller, the developer or anyone
+    else.
+
+Files you create
+  Backup files (.json), CSV exports and PDFs you print are saved where
+  you choose and contain the information you entered. Store, share and
+  delete them according to your school or district's policies.
+
+Your responsibilities
+  You are responsible for deciding what student information to enter
+  and for following your school or district's policies and any laws
+  that apply to student information. Enter only what you need; a
+  first name and grade are enough. Small Group Rotation Manager does not make claims
+  of compliance with any privacy law or regulation, including FERPA.
+
+Removing information
+  - Delete a student permanently (archive the student first) to remove
+    the student, their group memberships and their entries in session
+    history.
+  - Settings > Data & backups > Clear all data removes every record.
+  - Clearing your browser's site data for local files also removes all
+    records. Delete any backup and export files separately.
+
+
+EDUCATIONAL USE NOTICE
+----------------------------------------------------------------------
+
+Small Group Rotation Manager is a planning and record-keeping tool. The
+sample configurations are examples, not recommended or required
+instructional models. The scheduler arranges groups according to the
+rules you set; it does not decide what instruction students need.
+Participation records reflect what you enter. Professional decisions
+remain with qualified educators following their school's procedures.
+
+
+LICENSE
+----------------------------------------------------------------------
+
+This license is an agreement between you, the purchaser, and the seller
+from whom you purchased Small Group Rotation Manager.
+
+1. License grant
+   On purchase you receive a non-exclusive, non-transferable license for
+   one person (the purchaser) to install and use Small Group Rotation
+   Manager on any computers that person uses for their own teaching,
+   tutoring or intervention work, including use with any number of
+   students.
+
+2. You may
+   - Use the application for personal, classroom, tutoring or school
+     intervention work.
+   - Keep copies of the application and its documents for backup.
+   - Print and share reports you create with the application with
+     families, colleagues and school teams as your school allows.
+
+3. You may not
+   - Share, resell, sublicense, give away, or upload the application or
+     its documentation to any website, shared drive, network location
+     or marketplace where others can obtain it.
+   - Claim the application or its documentation as your own work.
+   - Remove copyright, license or attribution notices.
+   A school or organization that wants several staff members to use the
+   application needs one license per user. Contact the seller for
+   multi-user licensing.
+
+4. Ownership
+   The application, its design and its documentation remain the
+   property of the seller and its licensors. Records you enter are
+   yours.
+
+5. No warranty
+   The application is provided "as is", without warranty of any kind,
+   express or implied, including warranties of merchantability, fitness
+   for a particular purpose and non-infringement. You are responsible
+   for keeping regular backups of your records.
+
+6. Limitation of liability
+   To the extent permitted by law, the seller and developer are not
+   liable for any loss of data, loss of use, or indirect, incidental or
+   consequential damages arising from the use of, or inability to use,
+   the application, including loss of records caused by clearing browser
+   data, browser or operating-system changes, or hardware failure.
+
+7. Termination
+   This license ends automatically if you do not comply with these
+   terms. On termination you must delete all copies of the application.
+   Records you have exported remain yours.
+
+8. Sample content
+   Sample students, groups, stations, schedules and sessions are fictional and are
+   included for demonstration only. Any resemblance to real people is
+   coincidental.
+
+
+THIRD-PARTY SOFTWARE NOTICES
+----------------------------------------------------------------------
+
+Small Group Rotation Manager includes open-source software. Each
+component is used under its own license, reproduced below. These
+licenses apply to the named components only, not to Small Group
+Rotation Manager as a whole.
+
+{{THIRD_PARTY}}

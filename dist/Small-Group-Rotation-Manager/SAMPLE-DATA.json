@@ -1,0 +1,4899 @@
+{
+  "app": "small-group-rotation-manager",
+  "formatVersion": 1,
+  "appVersion": "1.0.0",
+  "exportedAt": "2026-12-21T08:00:00.000Z",
+  "settings": null,
+  "data": {
+    "students": [
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-1",
+        "firstName": "Amara",
+        "lastName": "Abbott",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-101"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-2",
+        "firstName": "Ben",
+        "lastName": "Brightwater",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-102"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-3",
+        "firstName": "Carmen",
+        "lastName": "Castell",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-103"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-4",
+        "firstName": "Dev",
+        "lastName": "Dunmore",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-104",
+        "notes": "Fictional note: prefers seating near the board."
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-5",
+        "firstName": "Elena",
+        "lastName": "Everly",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-105"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-6",
+        "firstName": "Felix",
+        "lastName": "Fairbank",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-106"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-7",
+        "firstName": "Grace",
+        "lastName": "Glenwood",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-107"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-8",
+        "firstName": "Hiro",
+        "lastName": "Hollis",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-108"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-9",
+        "firstName": "Isla",
+        "lastName": "Ivers",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-109"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-10",
+        "firstName": "Jonah",
+        "lastName": "Juniper",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-110"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-11",
+        "firstName": "Kira",
+        "lastName": "Kettering",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-111"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-12",
+        "firstName": "Leo",
+        "lastName": "Larkspur",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-112"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-13",
+        "firstName": "Maya",
+        "lastName": "Merriweather",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-113"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-14",
+        "firstName": "Nico",
+        "lastName": "Northcott",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-114"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-15",
+        "firstName": "Olive",
+        "lastName": "Oakley",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-115"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-16",
+        "firstName": "Priya",
+        "lastName": "Pemberton",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-116"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-17",
+        "firstName": "Quinn",
+        "lastName": "Quill",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-117"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-18",
+        "firstName": "Rosa",
+        "lastName": "Redfern",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-118"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-19",
+        "firstName": "Sami",
+        "lastName": "Stillwell",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-119"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-student-20",
+        "firstName": "Theo",
+        "lastName": "Thornbury",
+        "grade": "2",
+        "status": "active",
+        "studentCode": "S-120"
+      }
+    ],
+    "groups": [
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-group-1",
+        "name": "Blue Group",
+        "color": "#6C8FB3",
+        "subject": "Reading",
+        "targetSkill": "Short vowel sounds",
+        "studentIds": [
+          "sample-student-1",
+          "sample-student-2",
+          "sample-student-3",
+          "sample-student-4",
+          "sample-student-5"
+        ],
+        "preferredMinutes": 20
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-group-2",
+        "name": "Green Group",
+        "color": "#78947E",
+        "subject": "Reading",
+        "targetSkill": "Consonant blends",
+        "studentIds": [
+          "sample-student-6",
+          "sample-student-7",
+          "sample-student-8",
+          "sample-student-9",
+          "sample-student-10"
+        ],
+        "preferredMinutes": 20
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-group-3",
+        "name": "Gold Group",
+        "color": "#D3A65A",
+        "subject": "Reading",
+        "targetSkill": "Reading fluency",
+        "studentIds": [
+          "sample-student-11",
+          "sample-student-12",
+          "sample-student-13",
+          "sample-student-14",
+          "sample-student-15"
+        ],
+        "preferredMinutes": 20,
+        "notes": "Fictional note: practise repeated reading with timers."
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-group-4",
+        "name": "Red Group",
+        "color": "#B4534A",
+        "subject": "Reading",
+        "targetSkill": "Comprehension: main idea",
+        "studentIds": [
+          "sample-student-16",
+          "sample-student-17",
+          "sample-student-18",
+          "sample-student-19",
+          "sample-student-20"
+        ],
+        "preferredMinutes": 20
+      }
+    ],
+    "staff": [
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-staff-teacher",
+        "name": "Ms. Rivera (sample)",
+        "role": "Teacher"
+      }
+    ],
+    "stations": [
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-station-teacher",
+        "name": "Teacher Table",
+        "capacity": 6,
+        "type": "teacher-led",
+        "availableDays": [],
+        "availableTimes": [],
+        "teacherLed": true,
+        "allowSharing": false,
+        "active": true,
+        "location": "Back kidney table",
+        "materials": "Leveled readers, whiteboards",
+        "description": "Guided small-group lesson."
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-station-reading",
+        "name": "Independent Reading",
+        "capacity": 6,
+        "type": "independent",
+        "availableDays": [],
+        "availableTimes": [],
+        "teacherLed": false,
+        "allowSharing": false,
+        "active": true,
+        "location": "Reading corner",
+        "materials": "Book bins",
+        "description": "Read-to-self with book bins."
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-station-wordwork",
+        "name": "Word Work",
+        "capacity": 6,
+        "type": "independent",
+        "availableDays": [],
+        "availableTimes": [],
+        "teacherLed": false,
+        "allowSharing": false,
+        "active": true,
+        "location": "Center tables",
+        "materials": "Letter tiles, word cards"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-station-tech",
+        "name": "Technology",
+        "capacity": 5,
+        "type": "technology",
+        "availableDays": [],
+        "availableTimes": [
+          {
+            "start": "08:00",
+            "end": "11:30"
+          },
+          {
+            "start": "12:30",
+            "end": "15:00"
+          }
+        ],
+        "teacherLed": false,
+        "allowSharing": false,
+        "active": true,
+        "location": "Computer counter",
+        "materials": "5 tablets"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-station-partner",
+        "name": "Partner Work",
+        "capacity": 10,
+        "type": "partner",
+        "availableDays": [],
+        "availableTimes": [],
+        "teacherLed": false,
+        "allowSharing": true,
+        "active": true,
+        "location": "Carpet",
+        "materials": "Math games, partner reading cards"
+      }
+    ],
+    "schedules": [
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-schedule-literacy",
+        "name": "Literacy Rotations",
+        "description": "Fictional sample: four reading groups rotate through four stations.",
+        "days": [
+          "mon",
+          "wed",
+          "fri"
+        ],
+        "startTime": "09:00",
+        "endTime": "10:29",
+        "blocks": [
+          {
+            "id": "sample-block-lit-1",
+            "kind": "rotation",
+            "start": "09:00",
+            "end": "09:20",
+            "label": "Rotation 1"
+          },
+          {
+            "id": "sample-block-lit-2",
+            "kind": "transition",
+            "start": "09:20",
+            "end": "09:23",
+            "label": "Transition"
+          },
+          {
+            "id": "sample-block-lit-3",
+            "kind": "rotation",
+            "start": "09:23",
+            "end": "09:43",
+            "label": "Rotation 2"
+          },
+          {
+            "id": "sample-block-lit-4",
+            "kind": "transition",
+            "start": "09:43",
+            "end": "09:46",
+            "label": "Transition"
+          },
+          {
+            "id": "sample-block-lit-5",
+            "kind": "rotation",
+            "start": "09:46",
+            "end": "10:06",
+            "label": "Rotation 3"
+          },
+          {
+            "id": "sample-block-lit-6",
+            "kind": "transition",
+            "start": "10:06",
+            "end": "10:09",
+            "label": "Transition"
+          },
+          {
+            "id": "sample-block-lit-7",
+            "kind": "rotation",
+            "start": "10:09",
+            "end": "10:29",
+            "label": "Rotation 4"
+          }
+        ],
+        "groupIds": [
+          "sample-group-1",
+          "sample-group-2",
+          "sample-group-3",
+          "sample-group-4"
+        ],
+        "stationIds": [
+          "sample-station-teacher",
+          "sample-station-reading",
+          "sample-station-wordwork",
+          "sample-station-tech"
+        ],
+        "staff": [
+          {
+            "staffId": "sample-staff-teacher",
+            "unavailable": []
+          }
+        ],
+        "rules": [
+          {
+            "id": "sample-rule-1",
+            "type": "require-teacher-led",
+            "strength": "required",
+            "groupId": "all"
+          }
+        ],
+        "repeatPolicy": "never",
+        "usePreferredStations": true,
+        "assignments": [
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-wordwork",
+            "activity": "Sort short-vowel word cards"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-wordwork",
+            "activity": "Sort short-vowel word cards"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-wordwork",
+            "activity": "Sort short-vowel word cards"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-wordwork",
+            "activity": "Sort short-vowel word cards"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-teacher"
+          }
+        ],
+        "generated": [
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-wordwork"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-wordwork"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-wordwork"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-1",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-3",
+            "stationId": "sample-station-wordwork"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-5",
+            "stationId": "sample-station-reading"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-lit-7",
+            "stationId": "sample-station-teacher"
+          }
+        ],
+        "generatedAt": "2026-12-21T08:00:00.000Z"
+      },
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-schedule-math",
+        "name": "Math Rotations",
+        "description": "Fictional sample: shorter afternoon math rotations; Partner Work can hold two groups.",
+        "days": [
+          "tue",
+          "thu"
+        ],
+        "startTime": "13:00",
+        "endTime": "14:06",
+        "blocks": [
+          {
+            "id": "sample-block-math-1",
+            "kind": "rotation",
+            "start": "13:00",
+            "end": "13:15",
+            "label": "Rotation 1"
+          },
+          {
+            "id": "sample-block-math-2",
+            "kind": "transition",
+            "start": "13:15",
+            "end": "13:17",
+            "label": "Transition"
+          },
+          {
+            "id": "sample-block-math-3",
+            "kind": "rotation",
+            "start": "13:17",
+            "end": "13:32",
+            "label": "Rotation 2"
+          },
+          {
+            "id": "sample-block-math-4",
+            "kind": "transition",
+            "start": "13:32",
+            "end": "13:34",
+            "label": "Transition"
+          },
+          {
+            "id": "sample-block-math-5",
+            "kind": "rotation",
+            "start": "13:34",
+            "end": "13:49",
+            "label": "Rotation 3"
+          },
+          {
+            "id": "sample-block-math-6",
+            "kind": "transition",
+            "start": "13:49",
+            "end": "13:51",
+            "label": "Transition"
+          },
+          {
+            "id": "sample-block-math-7",
+            "kind": "rotation",
+            "start": "13:51",
+            "end": "14:06",
+            "label": "Rotation 4"
+          }
+        ],
+        "groupIds": [
+          "sample-group-1",
+          "sample-group-2",
+          "sample-group-3",
+          "sample-group-4"
+        ],
+        "stationIds": [
+          "sample-station-teacher",
+          "sample-station-tech",
+          "sample-station-partner"
+        ],
+        "staff": [
+          {
+            "staffId": "sample-staff-teacher",
+            "unavailable": []
+          }
+        ],
+        "rules": [
+          {
+            "id": "sample-rule-2",
+            "type": "require-teacher-led",
+            "strength": "required",
+            "groupId": "all"
+          },
+          {
+            "id": "sample-rule-3",
+            "type": "require-station",
+            "strength": "preferred",
+            "groupId": "all",
+            "stationId": "sample-station-tech"
+          }
+        ],
+        "repeatPolicy": "allow",
+        "usePreferredStations": true,
+        "assignments": [
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-teacher"
+          }
+        ],
+        "generated": [
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-1",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-2",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-teacher"
+          },
+          {
+            "groupId": "sample-group-3",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-1",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-3",
+            "stationId": "sample-station-tech"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-5",
+            "stationId": "sample-station-partner"
+          },
+          {
+            "groupId": "sample-group-4",
+            "blockId": "sample-block-math-7",
+            "stationId": "sample-station-teacher"
+          }
+        ],
+        "generatedAt": "2026-12-21T08:00:00.000Z"
+      }
+    ],
+    "weekPlans": [
+      {
+        "createdAt": "2026-12-21T08:00:00.000Z",
+        "updatedAt": "2026-12-21T08:00:00.000Z",
+        "isSample": true,
+        "id": "sample-week-default",
+        "weekStart": "default",
+        "days": {
+          "mon": "sample-schedule-literacy",
+          "tue": "sample-schedule-math",
+          "wed": "sample-schedule-literacy",
+          "thu": "sample-schedule-math",
+          "fri": "sample-schedule-literacy"
+        }
+      }
+    ],
+    "sessions": [
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-0-sample-group-1",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-0-sample-group-2",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-0-sample-group-3",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-0-sample-group-4",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-1-sample-group-1",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "missed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-1-sample-group-2",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-1-sample-group-3",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-1-sample-group-4",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-2-sample-group-1",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-2-sample-group-2",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-2-sample-group-3",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-2-sample-group-4",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-3-sample-group-1",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-3-sample-group-2",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-3-sample-group-3",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-18T15:00:00.000Z",
+        "updatedAt": "2026-12-18T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-0-3-sample-group-4",
+        "date": "2026-12-18",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-0-sample-group-1",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "notes": "Fictional note: introduced new vocabulary.",
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-0-sample-group-2",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "absent"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-0-sample-group-3",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-0-sample-group-4",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-1-sample-group-1",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-1-sample-group-2",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "absent"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "notes": "Fictional note: introduced new vocabulary.",
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-1-sample-group-3",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-1-sample-group-4",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-2-sample-group-1",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-2-sample-group-2",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "absent"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-2-sample-group-3",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "notes": "Fictional note: introduced new vocabulary.",
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-2-sample-group-4",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-3-sample-group-1",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-3-sample-group-2",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "absent"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-3-sample-group-3",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-17T15:00:00.000Z",
+        "updatedAt": "2026-12-17T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-1-3-sample-group-4",
+        "date": "2026-12-17",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "notes": "Fictional note: introduced new vocabulary.",
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-0-sample-group-1",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-0-sample-group-2",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-0-sample-group-3",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-0-sample-group-4",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-1-sample-group-1",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-1-sample-group-2",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-1-sample-group-3",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-1-sample-group-4",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-2-sample-group-1",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-2-sample-group-2",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-2-sample-group-3",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-2-sample-group-4",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-3-sample-group-1",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-3-sample-group-2",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-3-sample-group-3",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-16T15:00:00.000Z",
+        "updatedAt": "2026-12-16T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-2-3-sample-group-4",
+        "date": "2026-12-16",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-0-sample-group-1",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-0-sample-group-2",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-0-sample-group-3",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-0-sample-group-4",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "13:00",
+        "endTime": "13:15",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "missed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-1-sample-group-1",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-1-sample-group-2",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-1-sample-group-3",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-1-sample-group-4",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "13:17",
+        "endTime": "13:32",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-2-sample-group-1",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-2-sample-group-2",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-2-sample-group-3",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-2-sample-group-4",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "13:34",
+        "endTime": "13:49",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-3-sample-group-1",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-3-sample-group-2",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-3-sample-group-3",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-partner",
+        "stationName": "Partner Work",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-15T15:00:00.000Z",
+        "updatedAt": "2026-12-15T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-3-3-sample-group-4",
+        "date": "2026-12-15",
+        "scheduleId": "sample-schedule-math",
+        "scheduleName": "Math Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-math-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "13:51",
+        "endTime": "14:06",
+        "durationMinutes": 15,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-0-sample-group-1",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-0-sample-group-2",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-0-sample-group-3",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-0-sample-group-4",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "rescheduled"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-1-sample-group-1",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-1-sample-group-2",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-1-sample-group-3",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-1-sample-group-4",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-2-sample-group-1",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-2-sample-group-2",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-2-sample-group-3",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-2-sample-group-4",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-3-sample-group-1",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-3-sample-group-2",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-3-sample-group-3",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-14T15:00:00.000Z",
+        "updatedAt": "2026-12-14T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-4-3-sample-group-4",
+        "date": "2026-12-14",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-0-sample-group-1",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-0-sample-group-2",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-0-sample-group-3",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-0-sample-group-4",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-1",
+        "rotationLabel": "Rotation 1",
+        "startTime": "09:00",
+        "endTime": "09:20",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-1-sample-group-1",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-1-sample-group-2",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-1-sample-group-3",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-1-sample-group-4",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-3",
+        "rotationLabel": "Rotation 2",
+        "startTime": "09:23",
+        "endTime": "09:43",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-2-sample-group-1",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-2-sample-group-2",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-2-sample-group-3",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-2-sample-group-4",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-5",
+        "rotationLabel": "Rotation 3",
+        "startTime": "09:46",
+        "endTime": "10:06",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-3-sample-group-1",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-1",
+        "groupName": "Blue Group",
+        "stationId": "sample-station-tech",
+        "stationName": "Technology",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-1",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-2",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-3",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-4",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-5",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-3-sample-group-2",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-2",
+        "groupName": "Green Group",
+        "stationId": "sample-station-wordwork",
+        "stationName": "Word Work",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-6",
+            "status": "missed"
+          },
+          {
+            "studentId": "sample-student-7",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-8",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-9",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-10",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-3-sample-group-3",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-3",
+        "groupName": "Gold Group",
+        "stationId": "sample-station-reading",
+        "stationName": "Independent Reading",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-11",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-12",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-13",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-14",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-15",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      },
+      {
+        "createdAt": "2026-12-11T15:00:00.000Z",
+        "updatedAt": "2026-12-11T15:00:00.000Z",
+        "isSample": true,
+        "id": "sample-session-5-3-sample-group-4",
+        "date": "2026-12-11",
+        "scheduleId": "sample-schedule-literacy",
+        "scheduleName": "Literacy Rotations",
+        "groupId": "sample-group-4",
+        "groupName": "Red Group",
+        "stationId": "sample-station-teacher",
+        "stationName": "Teacher Table",
+        "blockId": "sample-block-lit-7",
+        "rotationLabel": "Rotation 4",
+        "startTime": "10:09",
+        "endTime": "10:29",
+        "durationMinutes": 20,
+        "students": [
+          {
+            "studentId": "sample-student-16",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-17",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-18",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-19",
+            "status": "completed"
+          },
+          {
+            "studentId": "sample-student-20",
+            "status": "completed"
+          }
+        ],
+        "source": "live"
+      }
+    ],
+    "templates": [],
+    "activity": []
+  }
+}
